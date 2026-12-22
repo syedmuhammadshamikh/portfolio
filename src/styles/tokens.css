@@ -1,0 +1,69 @@
+/*
+ * Art direction: a precise, light engineering document. Soft off-white pages, deep navy
+ * type, one cobalt accent. Two dark navy bands — the work gallery and the contact finale —
+ * give the scroll its moments of drama. Components only use the semantic names below;
+ * a section's data-theme decides the values.
+ */
+:root {
+  --font-display: "Newsreader Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Hanken Grotesk Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Consolas, monospace;
+
+  --navy: #0e1525;
+  --cobalt: #2f5bff;
+  --cobalt-light: #8aa4ff;
+  --page: #f6f7f9;
+
+  --radius-s: 6px;
+  --radius-m: 14px;
+  --radius-l: 22px;
+  --container: 1360px;
+  --gutter: clamp(18px, 4vw, 56px);
+  --nav-h: 72px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  color-scheme: light;
+}
+
+:root,
+[data-theme="light"] {
+  --bg: #f6f7f9;
+  --surface: #eceff4;
+  --surface-raised: #ffffff;
+  --fg: #0e1525;
+  --fg-2: #39425a;
+  --fg-3: #5b6475;
+  --rule: #e1e5ec;
+  --rule-strong: #c8cfdb;
+  --accent: #2f5bff;
+  --accent-strong: #1e43d8;
+  --accent-soft: rgba(47, 91, 255, 0.08);
+  --accent-glow: rgba(47, 91, 255, 0.22);
+  --on-accent: #ffffff;
+  --ok: #15803d;
+  --frame-chrome: #eef1f5;
+  --shadow: 0 1px 2px rgba(14, 21, 37, 0.06), 0 28px 56px -28px rgba(14, 21, 37, 0.22);
+  --shadow-lg: 0 2px 4px rgba(14, 21, 37, 0.05), 0 60px 100px -40px rgba(14, 21, 37, 0.32);
+}
+
+[data-theme="dark"] {
+  --bg: #0e1525;
+  --surface: #141d32;
+  --surface-raised: #19233c;
+  --fg: #eef1f7;
+  --fg-2: #b6bdcd;
+  --fg-3: #8b94a9;
+  --rule: #222c45;
+  --rule-strong: #34405d;
+  --accent: #8aa4ff;
+  --accent-strong: #a9bcff;
+  --accent-soft: rgba(138, 164, 255, 0.13);
+  --accent-glow: rgba(47, 91, 255, 0.45);
+  --on-accent: #0e1525;
+  --ok: #4ade80;
+  --frame-chrome: #172038;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 40px 80px -40px rgba(0, 0, 0, 0.8);
+  --shadow-lg: 0 1px 0 rgba(0, 0, 0, 0.4), 0 60px 120px -40px rgba(0, 0, 0, 0.9);
+  color-scheme: dark;
+}
